@@ -1,0 +1,8 @@
+# Keep repository bytes verbatim so MANIFEST.sha256 verifies after a clone
+# on any platform (no CRLF/LF conversion by git).
+* -text
+
+*.png  binary
+*.jpeg binary
+*.jpg  binary
+*.pt   binary

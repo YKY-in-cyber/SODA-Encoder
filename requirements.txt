@@ -1,0 +1,8 @@
+# Install a CUDA-compatible PyTorch build separately for the local driver.
+torch
+numpy
+opencv-python
+scikit-image
+scipy
+matplotlib
+tqdm

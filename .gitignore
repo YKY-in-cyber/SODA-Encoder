@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+outputs/
+pred/
+pred_ui/
+retests/
+*.npz
+*.npy
+*.log
+*.done
+.DS_Store
